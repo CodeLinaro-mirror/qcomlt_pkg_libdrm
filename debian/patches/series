@@ -1,2 +1,2 @@
 01_default_perms.diff
-02_kbsd_modeset.diff
+02_fix_qxl_drm_h.diff
