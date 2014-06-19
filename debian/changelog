@@ -1,3 +1,15 @@
+libdrm (2.4.52-2~linaro2) trusty; urgency=medium
+
+  * Upload to trusty
+
+ -- Nicolas Dechesne <ndec13@gmail.com>  Thu, 17 Apr 2014 08:07:35 +0000
+
+libdrm (2.4.52-2~linaro1) unstable; urgency=low
+
+  * Enable freedreno API. (Closes: #741509)
+
+ -- Fathi Boudra <fathi.boudra@linaro.org>  Sat, 15 Mar 2014 16:35:08 +0200
+
 libdrm (2.4.52-1) unstable; urgency=medium
 
   [ Julien Cristau ]
