@@ -1,3 +1,19 @@
+libdrm (2.4.54-1) unstable; urgency=medium
+
+  [ Andreas Boll ]
+  * New upstream release.
+  * Add 02_fix_qxl_drm_h.diff (Closes: #746807).
+
+ -- Julien Cristau <jcristau@debian.org>  Sat, 10 May 2014 15:38:16 +0200
+
+libdrm (2.4.53-1) unstable; urgency=medium
+
+  [ Timo Aaltonen ]
+  * New upstream release.
+    - 02_kbsd_modeset.diff dropped, upstream
+
+ -- Julien Cristau <jcristau@debian.org>  Sun, 27 Apr 2014 22:15:55 +0200
+
 libdrm (2.4.52-2~linaro2) trusty; urgency=medium
 
   * Upload to trusty
