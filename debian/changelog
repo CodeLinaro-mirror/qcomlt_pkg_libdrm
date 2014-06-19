@@ -1,3 +1,9 @@
+libdrm (2.4.54-1~linaro1) trusty; urgency=medium
+
+  * Upload to trusty with freedreno enabled
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Thu, 19 Jun 2014 13:31:33 +0000
+
 libdrm (2.4.54-1) unstable; urgency=medium
 
   [ Andreas Boll ]
