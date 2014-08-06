@@ -1,3 +1,12 @@
+libdrm (2.4.56-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Enable building freedreno and exynos on arm. (Closes: #741509)
+  * Add a squashed patch from upstream to hide all private symbols.
+    - 03_hide_symbols.diff
+
+ -- Maarten Lankhorst <maarten.lankhorst@ubuntu.com>  Wed, 06 Aug 2014 12:15:26 +0200
+
 libdrm (2.4.54-1) unstable; urgency=medium
 
   [ Andreas Boll ]
