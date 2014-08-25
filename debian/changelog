@@ -1,3 +1,9 @@
+libdrm (2.4.56-1~linaro1) trusty; urgency=medium
+
+  * Release to Linaro 'trusty'
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Mon, 25 Aug 2014 15:19:31 +0000
+
 libdrm (2.4.56-1) unstable; urgency=medium
 
   * New upstream release.
